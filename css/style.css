@@ -291,3 +291,29 @@ p { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; }
 }
+
+/* Gymnases et grands équipements sportifs : mis en avant à la demande de Tom (18/12/2026) */
+.sport { margin-top: 18px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; padding: 48px; border-radius: var(--rayon); background: var(--graphite); color: var(--blanc); }
+.sport__titre { font-size: clamp(28px, 3vw, 38px); }
+.sport__texte p { margin-top: 16px; color: rgba(255,255,255,.82); max-width: 52ch; }
+.sport__points { list-style: none; margin: 26px 0 0; padding: 0; border-top: 1px solid rgba(255,255,255,.18); }
+.sport__points li { padding: 11px 0 11px 26px; position: relative; border-bottom: 1px solid rgba(255,255,255,.18); font: 500 18px/1.3 var(--titre); }
+.sport__points li::before { content: ""; position: absolute; left: 0; top: 50%; width: 12px; height: 2px; background: var(--or); }
+.sport__schema { margin: 0; }
+.sport__schema svg { display: block; width: 100%; height: auto; }
+.sch-beton { fill: #C9CFD1; }
+.sch-sol { stroke: rgba(255,255,255,.45); stroke-width: 1.5; stroke-dasharray: 6 5; }
+.sch-cote line { stroke: rgba(255,255,255,.7); stroke-width: 1; }
+.sch-cote text, .sch-legende { fill: rgba(255,255,255,.85); font: 500 15px var(--titre); letter-spacing: .02em; }
+.sch-legende--bleu { fill: #7FB2F0; }
+.sch-charges path { fill: none; stroke: var(--or); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.sch-report { fill: none; stroke: #4C93EC; stroke-width: 2.5; stroke-dasharray: 7 6; }
+.sch-fleche { fill: none; stroke: #4C93EC; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 980px) {
+  .sport { grid-template-columns: 1fr; gap: 32px; padding: 36px 28px; }
+}
+@media (max-width: 620px) {
+  .sport { padding: 28px 20px; margin-top: 12px; }
+  .sport__points li { font-size: 16.5px; }
+  .sch-cote text, .sch-legende { font-size: 23px; }
+}

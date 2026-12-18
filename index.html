@@ -78,7 +78,7 @@
 <div class="faits conteneur" role="list" aria-label="Le bureau en bref">
   <div class="fait" role="listitem"><strong>Depuis 1953</strong><span>des études techniques pour la construction</span></div>
   <div class="fait" role="listitem"><strong>Lot gros œuvre</strong><span>avant-projet et plans béton armé d'exécution</span></div>
-  <div class="fait" role="listitem"><strong>4&nbsp;familles d'ouvrages</strong><span>logements, industrie, public, tertiaire</span></div>
+  <div class="fait" role="listitem"><strong>5&nbsp;familles d'ouvrages</strong><span>logements, industrie, public, tertiaire, sport</span></div>
   <div class="fait" role="listitem"><strong>Public, privé, particuliers</strong><span>tous les maîtres d'ouvrage</span></div>
 </div>
 
@@ -130,8 +130,45 @@
         <h3>Bâtiments tertiaires</h3>
       </article>
     </div>
+    <article class="sport">
+      <div class="sport__texte">
+        <h3 class="sport__titre">Gymnases et grands équipements sportifs</h3>
+        <p>Une salle de sport demande un grand volume libre, sans poteau au milieu du terrain. La toiture franchit toute la largeur et ses charges se reportent sur quelques appuis seulement.</p>
+        <p>Nous étudions ces structures en béton armé, de l'avant-projet aux plans d'exécution.</p>
+        <ul class="sport__points">
+          <li>Grandes portées sans appui intermédiaire</li>
+          <li>Efforts concentrés sur les appuis</li>
+          <li>Reports de charges jusqu'aux fondations</li>
+        </ul>
+      </div>
+      <figure class="sport__schema">
+        <svg viewBox="0 0 560 300" role="img" aria-labelledby="schema-titre">
+          <title id="schema-titre">Coupe de principe d'un gymnase : la toiture franchit toute la portée et ses charges descendent par les poteaux jusqu'aux fondations</title>
+          <g class="sch-cote">
+            <line x1="67" y1="34" x2="493" y2="34"/>
+            <line x1="61" y1="42" x2="73" y2="26"/><line x1="487" y1="42" x2="499" y2="26"/>
+            <line x1="67" y1="40" x2="67" y2="70"/><line x1="493" y1="40" x2="493" y2="70"/>
+            <text x="280" y="24" text-anchor="middle">Portée libre</text>
+          </g>
+          <g class="sch-charges">
+            <path d="M110 52v20M190 52v20M280 52v20M370 52v20M450 52v20"/>
+            <path d="M104 64l6 9 6-9M184 64l6 9 6-9M274 64l6 9 6-9M364 64l6 9 6-9M444 64l6 9 6-9"/>
+          </g>
+          <rect class="sch-beton" x="52" y="76" width="456" height="18"/>
+          <rect class="sch-beton" x="58" y="94" width="18" height="146"/>
+          <rect class="sch-beton" x="484" y="94" width="18" height="146"/>
+          <rect class="sch-beton" x="40" y="248" width="54" height="16"/>
+          <rect class="sch-beton" x="466" y="248" width="54" height="16"/>
+          <line class="sch-sol" x1="20" y1="240" x2="540" y2="240"/>
+          <path class="sch-report" d="M240 85H67V256M320 85H493V256"/>
+          <path class="sch-fleche" d="M61 268l6 10 6-10M487 268l6 10 6-10"/>
+          <text class="sch-legende" x="280" y="168" text-anchor="middle">Volume libre, sans poteau</text>
+          <text class="sch-legende sch-legende--bleu" x="280" y="292" text-anchor="middle">Report des charges jusqu'aux fondations</text>
+        </svg>
+      </figure>
+    </article>
     <div class="clients">
-      <div class="client"><h3>Secteur public</h3><p>Bâtiments publics</p></div>
+      <div class="client"><h3>Secteur public</h3><p>Bâtiments publics et équipements sportifs</p></div>
       <div class="client"><h3>Secteur privé</h3><p>Logements, industrie et tertiaire</p></div>
       <div class="client"><h3>Particuliers</h3><p>Votre projet de construction</p></div>
     </div>
