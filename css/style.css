@@ -317,3 +317,22 @@ p { margin: 0; }
   .sport__points li { font-size: 16.5px; }
   .sch-cote text, .sch-legende { font-size: 23px; }
 }
+
+/* Logo du bureau (fiche Google) : version blanche sur la photo, en couleur sur fond blanc */
+.marque__logo { height: 60px; width: auto; }
+.marque__logo--couleur { display: none; }
+.entete.est-plein .marque__logo--blanc, .entete.est-ouvert .marque__logo--blanc { display: none; }
+.entete.est-plein .marque__logo--couleur, .entete.est-ouvert .marque__logo--couleur { display: block; }
+.pied__logo { height: 64px; width: auto; }
+
+/* Quatrième rangée de la galerie : les plans et les maquettes 3D du bureau */
+.plans { margin-top: 40px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px 32px; flex-wrap: wrap; padding-top: 22px; border-top: 1px solid var(--filet); }
+.plans__titre { font-size: 24px; }
+.plans__texte { color: var(--graphite-2); max-width: 60ch; }
+.galerie--plans { margin-top: 20px; }
+.galerie__case--plan { background: #F4F5F5; }
+.galerie__case--plan img { object-position: center top; }
+@media (max-width: 620px) {
+  .marque__logo { height: 44px; }
+  .plans__titre { font-size: 21px; }
+}
